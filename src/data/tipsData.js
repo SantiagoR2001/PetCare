@@ -1,8 +1,8 @@
 export const CARE_TIPS = [
-  "Tip 1: Ensure your pet always has access to fresh, clean water.",
-  "Tip 2: Schedule regular veterinary checkups at least once a year.",
-  "Tip 3: Provide a balanced and nutritious diet suited for their age and species.",
-  "Tip 4: Keep your pet active with physical play and daily exercise.",
-  "Tip 5: Groom them regularly to maintain a healthy coat and skin.",
-  "Tip 6: Ensure their living and sleeping environment is clean and safe."
+  "Consejo 1: Asegúrate de que tu mascota siempre tenga acceso a agua limpia y fresca.",
+  "Consejo 2: Programa chequeos veterinarios regulares al menos una vez al año.",
+  "Consejo 3: Proporciona una dieta balanceada y nutritiva adecuada a su edad y especie.",
+  "Consejo 4: Mantén a tu mascota activa con juego físico y ejercicio diario.",
+  "Consejo 5: Asearla regularmente para mantener un pelaje y piel saludables.",
+  "Consejo 6: Asegúrate de que su entorno para vivir y dormir sea limpio y seguro."
 ];
